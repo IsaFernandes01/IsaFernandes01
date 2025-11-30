@@ -1,16 +1,11 @@
-## Hi there 👋
+## Hey there 👋
+I'm Isadora, still learning programming
+Trying to comprehend studying by building new applications and challenging myself
+Looking to work as a back-end developer (Junior)
+My Stack is: JavaScript/TypeScript and NestJS
+Currently working at a personal project building an Library Manager
 
-<!--
-**IsaFernandes01/IsaFernandes01** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Fun facts:
+- Quick learner
+- I live in Brazil
+- Good english for conversations
