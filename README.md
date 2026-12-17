@@ -1,15 +1,17 @@
-## Hey there 👋
-I'm Isadora, still learning programming
+## Isadora Leite Fernandes
 
-Trying to comprehend studying by building new applications and challenging myself
+### Java SE & SQL
+Information Systems undergraduate student and IT Technician, focused in back-end software development. Targeting building structured APIs and business logic.
 
-Looking to work as a back-end developer (Junior)
+### Practical Experience
+WorldSkills 2026 Competitor: Intensive technical training focused on building fullstack application under strict deadlines.
+Software Development - Public Library: Participated in requirements gathering, target audience analysis, system structuring, and deadlines to software delivery.
 
-My Stack is: JavaScript/TypeScript and NestJS
+### Technical Knowledge
+Languages: Java (Java SE, POO), PHP, JavaScript
+Databases: MySQL, SQL(DDL, DML, Transactions, Triggers)
+Architecture & Concepts: APIs, MVC Pattern, Git, GitHub
 
-Currently working at a personal project building an Library Manager
-
-Fun facts:
-- Quick learner
-- I live in Brazil
-- Good english for conversations
+### Contact
+LinkedIn: linkedin.com/in/isadora-leite-fernandes-85b9791bb
+Email: isadorafernandes628@gmail.com
